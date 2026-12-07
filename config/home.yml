@@ -12,24 +12,19 @@
           collapse-after: 3
           cache: 12h
           feeds:
-            - url: https://selfh.st/rss/
-              title: selfh.st
-              limit: 4
-            - url: https://ciechanow.ski/atom.xml
-            - url: https://www.joshwcomeau.com/rss.xml
-              title: Josh Comeau
-            - url: https://samwho.dev/rss.xml
-            - url: https://ishadeed.com/feed.xml
-              title: Ahmad Shadeed
+            - url: https://iosdevweekly.com/issues.rss
+              title: iOS Dev Weekly
+              limit: 3
+            - url: https://www.swiftbysundell.com/rss
+              title: Swift by Sundell
+              limit: 3
+            - url: https://www.macstories.net/feed/
+              title: MacStories
+              limit: 3
+            - url: https://feeds.macrumors.com/MacRumors-All
+              title: MacRumors
+              limit: 3
 
-        - type: twitch-channels
-          channels:
-            - theprimeagen
-            - j_blow
-            - giantwaffle
-            - cohhcarnage
-            - christitustech
-            - EJ_SA
 
     - size: full
       widgets:
@@ -40,11 +35,29 @@
 
         - type: videos
           channels:
-            - UCXuqSBlHAE6Xw-yeJA0Tunw # Linus Tech Tips
-            - UCR-DXc1voovS8nhAvccRZhg # Jeff Geerling
-            - UCsBjURrPoezykLs9EqgamOA # Fireship
+            - UC0y5KsJPqgkH-yeuJBJQOKg # English with Evie
+            - UC2L7vR43LKuBXXV2AentEMw # Luke's English Podcast
+            - UC415bOPUcGSamy543abLmRA # Cleo Abram
             - UCBJycsmduvYEL83R_U4JriQ # Marques Brownlee
+            - UCBa5G_ESCn8Yd4vw5U-gIcg # Stanford Online
+            - UCGq-a57w-aPwyi3pW7XLiHw # The Diary Of A CEO
+            - UCHaHD477h-FeBbVh9Sh7syA # BBC Learning English
+            - UCHbx9IUW7eCeJsC4sBCTNBA # iFixit
+            - UCHlNU7kIZhRgSbhHvFoy72w # Hugging Face
             - UCHnyfMqiRRG1u-2MsSQLbXA # Veritasium
+            - UCLKPca3kwwd-B59HNr-_lvA # AI Engineer
+            - UCLq8gNoee7oXM7MvTdjyQvA # Vercel
+            - UCPbwhExawYrn9xxI21TFfyw # The Pragmatic Engineer
+            - UCXUPKJO5MZQN11PqgIvyuvQ # Andrej Karpathy
+            - UCXzw-OdotBUcNA9yhuYQBwA # Awesome
+            - UCYO_jab_esuFRV4b17AJtAw # 3Blue1Brown
+            - UCZgt6AzoyjslHTC9dz0UoTw # ByteByteGo
+            - UCcefcZRL2oaA_uBNeo5UOWg # Y Combinator
+            - UCf0-kADURxUJdv2dx_7dXLA # BeeLikeNative
+            - UCiq1FIgtEK7LRAOB1JXTPig # Silicon Valley Girl
+            - UCvgLaFuTGGRXl0eyvBRCifA # Easy English
+            - UCxJGMJbjokfnr2-s4_RXPxQ # Speak English With Vanessa
+            - UCz4tgANd4yy8Oe0iXCdSWfA # English with Lucy
 
         - type: group
           widgets:
@@ -58,7 +71,7 @@
     - size: small
       widgets:
         - type: weather
-          location: London, United Kingdom
+          location: Beijing, China
           units: metric # alternatively "imperial"
           hour-format: 12h # alternatively "24h"
           # Optionally hide the location from being displayed in the widget
@@ -81,7 +94,7 @@
           cache: 1d
           # Without authentication the Github API allows for up to 60 requests per hour. You can create a
           # read-only token from your Github account settings and use it here to increase the limit.
-          # token: ...
+          token: ${GITHUB_TOKEN}
           repositories:
             - glanceapp/glance
             - go-gitea/gitea
