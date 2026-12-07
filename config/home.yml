@@ -4,27 +4,23 @@
   columns:
     - size: small
       widgets:
+        - type: clock
+          hour-format: 24h
+          timezones:
+            - timezone: Asia/Shanghai
+              label: Beijing
+
         - type: calendar
           first-day-of-week: monday
 
-        - type: rss
-          limit: 10
-          collapse-after: 3
-          cache: 12h
-          feeds:
-            - url: https://iosdevweekly.com/issues.rss
-              title: iOS Dev Weekly
-              limit: 3
-            - url: https://www.swiftbysundell.com/rss
-              title: Swift by Sundell
-              limit: 3
-            - url: https://www.macstories.net/feed/
-              title: MacStories
-              limit: 3
-            - url: https://feeds.macrumors.com/MacRumors-All
-              title: MacRumors
-              limit: 3
-
+        - type: group
+          widgets:
+            - type: reddit
+              subreddit: technology
+              show-thumbnails: true
+            - type: reddit
+              subreddit: selfhosted
+              show-thumbnails: true
 
     - size: full
       widgets:
@@ -59,14 +55,24 @@
             - UCxJGMJbjokfnr2-s4_RXPxQ # Speak English With Vanessa
             - UCz4tgANd4yy8Oe0iXCdSWfA # English with Lucy
 
-        - type: group
-          widgets:
-            - type: reddit
-              subreddit: technology
-              show-thumbnails: true
-            - type: reddit
-              subreddit: selfhosted
-              show-thumbnails: true
+        - type: rss
+          style: detailed-list
+          limit: 10
+          collapse-after: 3
+          cache: 12h
+          feeds:
+            - url: https://iosdevweekly.com/issues.rss
+              title: iOS Dev Weekly
+              limit: 3
+            - url: https://www.swiftbysundell.com/rss
+              title: Swift by Sundell
+              limit: 3
+            - url: https://www.macstories.net/feed/
+              title: MacStories
+              limit: 3
+            - url: https://feeds.macrumors.com/MacRumors-All
+              title: MacRumors
+              limit: 3
 
     - size: small
       widgets:
@@ -79,16 +85,24 @@
 
         - type: markets
           markets:
-            - symbol: SPY
+            - symbol: 000001.SS
+              name: Shanghai Composite
+            - symbol: 399001.SZ
+              name: Shenzhen Component
+            - symbol: 000300.SS
+              name: CSI 300
+            - symbol: ^GSPC
               name: S&P 500
-            - symbol: BTC-USD
-              name: Bitcoin
-            - symbol: NVDA
-              name: NVIDIA
+            - symbol: ^IXIC
+              name: Nasdaq Composite
+            - symbol: ^DJI
+              name: Dow Jones Industrial Average
             - symbol: AAPL
               name: Apple
-            - symbol: MSFT
-              name: Microsoft
+            - symbol: TSLA
+              name: Tesla
+            - symbol: NVDA
+              name: NVIDIA
 
         - type: releases
           cache: 1d
