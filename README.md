@@ -234,6 +234,21 @@ docker logs glance
 </details>
 
 <details>
+<summary><strong>Vercel Container</strong></summary>
+<br>
+
+1. Import your GitHub fork into Vercel with the repository root as the project directory. The committed [vercel.json](vercel.json) selects the **Container** preset so Vercel builds the root [Dockerfile](Dockerfile).
+2. Before deploying, set the project environment variable `PORT` to `8080` for both **Production** and **Preview**. This routes requests to Glance's default listening port.
+3. Deploy the project and open its production URL. To check the running container, visit `/api/healthz` on the same domain. A healthy instance returns HTTP 200 with an empty body.
+
+To customize the home page, edit [config/home.yml](config/home.yml). For global settings or additional pages, edit [config/glance.yml](config/glance.yml). Keep included files under `config/`. Pushing to the connected production branch rebuilds the image with this directory at `/app/config/`. If you change `server.port`, update `PORT` in Vercel to match.
+
+When syncing the fork, you can review changes to the [upstream example](docs/glance.yml) and copy any widgets you want into your own configuration.
+
+<hr>
+</details>
+
+<details>
 <summary><strong>Manual binary installation</strong></summary>
 <br>
 

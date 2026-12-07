@@ -9,6 +9,4 @@
 !/go.mod
 !/go.sum
 !main.go
-!docs/
-docs/*
-!docs/glance.yml
+!config/
