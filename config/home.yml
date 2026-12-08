@@ -13,17 +13,17 @@
         - type: calendar
           first-day-of-week: monday
 
-        - type: group
-          widgets:
-            - type: reddit
-              subreddit: technology
-              show-thumbnails: true
-            - type: reddit
-              subreddit: selfhosted
-              show-thumbnails: true
+        - type: weather
+          location: Beijing, China
+          units: metric # alternatively "imperial"
+          hour-format: 12h # alternatively "24h"
+          # Optionally hide the location from being displayed in the widget
+          # hide-location: true
 
     - size: full
       widgets:
+        - type: search
+
         - type: group
           widgets:
             - type: hacker-news
@@ -74,14 +74,18 @@
               title: MacRumors
               limit: 3
 
+        - type: group
+          widgets:
+            - type: reddit
+              subreddit: technology
+              show-thumbnails: true
+            - type: reddit
+              subreddit: selfhosted
+              show-thumbnails: true
+
     - size: small
       widgets:
-        - type: weather
-          location: Beijing, China
-          units: metric # alternatively "imperial"
-          hour-format: 12h # alternatively "24h"
-          # Optionally hide the location from being displayed in the widget
-          # hide-location: true
+        - type: to-do
 
         - type: markets
           markets:
